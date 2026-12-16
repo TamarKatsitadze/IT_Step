@@ -1,0 +1,26 @@
+sentence = "Python is an interesting programming language"
+print(len(sentence))
+print(sentence[:10])
+print(sentence[-10:])
+print(sentence.replace("interesting", "powerful"))
+text = sentence.replace("interesting", "powerful")
+print(text.upper())
+print(text.lower())
+                        
+
+name = input("name:")
+surname = input("surname:")
+age = input("age:")
+city = input("city:")
+fav_lan = input("favourite language:")
+hobby = input("hobby")
+
+print("========= MY Profile =========")
+print("")
+print("Name: ", name+" "+surname)
+print("Age: ", age)
+print("City: ", city)
+print("Favorite programming language: ", fav_lan)
+print("Hobby: ", hobby)
+print("")
+print("==============================")
